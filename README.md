@@ -17,7 +17,10 @@ Buka alamat lokal yang ditampilkan Vite. Untuk versi produksi gunakan `npm run b
 
 ## Eksperimen
 
-- Pilih PIN (0–9) atau kata sandi (a–z), dengan panjang target 1–6 karakter.
+- Pilih PIN (0–9) atau kata sandi dengan gabungan angka, huruf kecil, huruf besar, dan 32 simbol ASCII. Minimal satu jenis karakter harus dipilih.
+- Atur panjang tetap dari 1–6 karakter. Perubahan panjang menyesuaikan target dengan memotong atau menambahkan karakter pertama alfabet; karakter yang tidak sesuai juga diganti. Pengaturan baru mengulang simulasi.
+- Perubahan jenis karakter mempertahankan target, lalu menampilkan validasi jika target memakai karakter di luar pilihan. Tombol mulai dan satu langkah aktif setelah target sesuai.
+- Buka bagian “Karakter yang digunakan” untuk melihat seluruh alfabet dan urutannya. Ruang pencarian mengikuti jumlah karakter berbeda dipangkatkan panjang yang dipilih.
 - Mulai atau jeda simulasi, jalankan satu percobaan, dan reset.
 - Atur kecepatan dari 1 sampai 1.000 percobaan per detik.
 - Amati kandidat, digit yang cocok, 12 percobaan terakhir, pseudocode, dan ukuran ruang pencarian.
